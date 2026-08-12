@@ -1,0 +1,72 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "App",
+  "@appTitle": {
+    "description": "Application title"
+  },
+
+  "retryLabel": "Retry",
+  "@retryLabel": {
+    "description": "Label for retry buttons"
+  },
+
+  "errorGeneric": "Something went wrong.",
+  "@errorGeneric": {
+    "description": "Generic error message"
+  },
+
+  "errorNetwork": "No internet connection.",
+  "@errorNetwork": {
+    "description": "Network error message"
+  },
+
+  "emptyState": "Nothing here yet.",
+  "@emptyState": {
+    "description": "Empty list placeholder"
+  },
+
+  "loading": "Loading…",
+  "@loading": {
+    "description": "Generic loading label"
+  },
+
+  "loginTitle": "Sign in",
+  "@loginTitle": {
+    "description": "Login screen title"
+  },
+
+  "loginGoogleButton": "Continue with Google",
+  "@loginGoogleButton": {},
+
+  "loginAppleButton": "Continue with Apple",
+  "@loginAppleButton": {},
+
+  "loginEmailButton": "Sign in with email",
+  "@loginEmailButton": {},
+
+  "loginEmailLabel": "Email",
+  "@loginEmailLabel": {},
+
+  "loginPasswordLabel": "Password",
+  "@loginPasswordLabel": {},
+
+  "loginSubmitButton": "Sign in",
+  "@loginSubmitButton": {},
+
+  "validationRequired": "This field is required.",
+  "@validationRequired": {},
+
+  "validationEmail": "Enter a valid email address.",
+  "@validationEmail": {},
+
+  "validationMinLength": "Must be at least {min} characters.",
+  "@validationMinLength": {
+    "placeholders": {
+      "min": { "type": "int" }
+    }
+  },
+
+  "offlineBanner": "You are offline.",
+  "@offlineBanner": {}
+}

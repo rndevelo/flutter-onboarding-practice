@@ -1,0 +1,27 @@
+{
+  // Project-specific VS Code settings to work well with GitHub Copilot
+  "editor.inlineSuggest.enabled": true,
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+  "editor.quickSuggestions": { "other": true, "comments": false, "strings": false },
+  "editor.tabCompletion": "on",
+
+  // Enable Copilot inline suggestions explicitly if extension is installed
+  "github.copilot.inlineSuggest.enable": true,
+
+  // Recommended: show suggestions on Enter to accept with Enter
+  "editor.acceptSuggestionOnEnter": "on",
+
+  // Use the workspace's formatter and linting
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": false,
+
+  // Files and folders to exclude from source control suggestions
+  "search.exclude": {
+    "**/build": true,
+    "**/.dart_tool": true,
+    "**/generated": true,
+    "**/**.g.dart": true,
+    "**/**.freezed.dart": true,
+    "**/.pub-cache": true
+  }
+}

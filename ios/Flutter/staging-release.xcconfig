@@ -1,0 +1,3 @@
+#include "Release.xcconfig"
+APP_DISPLAY_NAME = App STG
+PRODUCT_BUNDLE_IDENTIFIER = com.example.app.staging

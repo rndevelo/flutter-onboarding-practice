@@ -1,0 +1,24 @@
+pre-commit:
+  parallel: true
+  commands:
+    format:
+      glob: "*.dart"
+      run: dart format --set-exit-if-changed {staged_files}
+    analyze:
+      run: flutter analyze lib
+
+commit-msg:
+  commands:
+    conventional:
+      run: |
+        MSG=$(cat {1})
+        if ! echo "$MSG" | grep -qE "^(feat|fix|chore|docs|style|refactor|test|ci|build|perf|revert)(\(.+\))?: .{1,100}"; then
+          echo ""
+          echo "❌ Commit message does not follow Conventional Commits:"
+          echo "   $MSG"
+          echo ""
+          echo "Format: <type>(<scope>): <description>"
+          echo "Types:  feat | fix | chore | docs | style | refactor | test | ci | build | perf | revert"
+          echo "Example: feat(auth): add Google Sign-In support"
+          exit 1
+        fi

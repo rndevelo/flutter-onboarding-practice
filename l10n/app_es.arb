@@ -1,0 +1,21 @@
+{
+  "@@locale": "es",
+
+  "appTitle": "App",
+  "retryLabel": "Reintentar",
+  "errorGeneric": "Algo salió mal.",
+  "errorNetwork": "Sin conexión a internet.",
+  "emptyState": "Todavía no hay nada aquí.",
+  "loading": "Cargando…",
+  "loginTitle": "Iniciar sesión",
+  "loginGoogleButton": "Continuar con Google",
+  "loginAppleButton": "Continuar con Apple",
+  "loginEmailButton": "Iniciar sesión con email",
+  "loginEmailLabel": "Email",
+  "loginPasswordLabel": "Contraseña",
+  "loginSubmitButton": "Iniciar sesión",
+  "validationRequired": "Este campo es obligatorio.",
+  "validationEmail": "Introduce una dirección de email válida.",
+  "validationMinLength": "Debe tener al menos {min} caracteres.",
+  "offlineBanner": "Sin conexión."
+}

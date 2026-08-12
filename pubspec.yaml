@@ -1,0 +1,69 @@
+name: flutter_template
+description: "Enterprise Flutter template: Clean Architecture, feature-first,
+  Riverpod, go_router, Dio."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons:
+  flutter_riverpod: ^3.4.2
+  go_router:
+  dio:
+  freezed_annotation:
+  json_annotation:
+
+  flutter_localizations:
+    sdk: flutter
+  intl:
+
+  shared_preferences:
+  flutter_secure_storage:
+
+    # Connectivity
+  connectivity_plus: ^6.1.5
+
+  curl_logger_dio_interceptor: 
+  logger:
+    # flutter_gen: 
+
+    # Auth (requires native setup — see docs/setup_auth.md)
+    # google_sign_in: 
+    # sign_in_with_apple: 
+    # flutter_appauth: 
+
+    # Biometrics (requires native setup)
+    # local_auth: 
+
+    # Location (requires native permissions)
+    # geolocator: 
+
+    # Push notifications — requires Firebase native setup
+    # firebase_core: 
+    # firebase_messaging: 
+    # firebase_crashlytics: 
+    # firebase_analytics: 
+
+    # Local notifications
+    # flutter_local_notifications: 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis:
+  flutter_lints:
+  build_runner:
+  freezed:
+  json_serializable:
+  mocktail:
+  flutter_launcher_icons:
+  flutter_native_splash:
+
+flutter:
+  uses-material-design: true
+  generate: true
